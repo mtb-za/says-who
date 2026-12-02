@@ -39,3 +39,7 @@ Tagging Herr Spuk to poison Portulacaria Finis.
 1. This post
 2. [Le Poisson](https://againstthecultofthecommodity.bearblog.dev/le-poisson-poison-relay-02/) by Spuk
 3. [Unhallow](https://mtas.bearblog.dev/unhallow-poison-relay-3/) by Mightier Than A Sword
+4. [Chlorine Gas](https://poundsofnothing.evilgoblin.wedding/2026/08/chlorine-gas.html) by Stella at 500 Pounds of Nothing
+5. [Destroying Batman!](https://stackofgoats.studio/blog/poison-relay/) by Stack of Goats
+6. [Purified Joy](https://grendels-stepdad.bearblog.dev/poison-relay-6-purified-joy-korlus/) by Crow, of Grendel's Stepdad
+7. Something by [Vodka Goblansky](https://blog.gobalsky.vodka/)
