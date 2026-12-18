@@ -8,7 +8,7 @@ tags: ['misc', 'books']
 
 Inspired by [idraluna](https://idraluna-archives.bearblog.dev/2026-bookpost/), a list of books that I read this year with super-short reviews of them.
 My storygraph has 100 recorded reads as I write this, so I am splitting them up.
-This first post (which may be the only one, depending on my mood) is the non-fiction I read this year, and one or two might still make it on in an update.
+This first post (which may be the only one, depending on my mood) is the non-fiction I read this year (25 books), and one or two I have on the go might still make it on in an update.
 Seems like I read a lot of history, for whatever reason.
 The list is in reverse order, with the most recent books first.
 Titles is bold are ones that I particularly liked, for whatever reason.
@@ -64,4 +64,4 @@ Titles is bold are ones that I particularly liked, for whatever reason.
 - _**Children of Ash and Elm: A History of the Vikings**_ by Neil Price:
   Great book looking at the history of the Vikings, across a much wider range than is normally given. Largely focuses on material culture, but also discusses some of the sagas and writings by others about north European raiders and traders. Pushes for a much more nuanced look than is normally the case.
 - _God's Monsters: Vengeful Spirits, Deadly Angels, Hybrid Creatures, and Divine Hitmen of the Bible_ by Esther J. Hamori:
-  Badly structured and repetitive. It felt like reading a podcast, with things from the last chapter being brought back as though I was going to forget them. As a podcast, this would probably have been fine, but as a book it felt disjointed and annoying.
+  Badly structured and repetitive. It felt like reading a podcast, with things from the previous chapter being brought back as though I was going to forget them immediately and the same trite analogy being trotted out repeatedly. As a podcast or read in a way that spaced the chapters out, this would probably have been fine, but as a book it felt disjointed and annoying.
