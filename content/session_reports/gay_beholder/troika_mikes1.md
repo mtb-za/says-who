@@ -15,7 +15,7 @@ A quick delve into Mike's Dungeon with oldhawkeyes, spuk and Griffiana on the Ga
   - Griffiana: Burgrave Von Le'Darovich (vampire)
   - mtb (me!): Michigan Jones (venturesome academic)
 
-== Summary of Events
+## Summary of Events
 
 A quick jaunt through the Sphere's to get back to Mike's Dungeon was no trouble, and then a pretty easy trip through the first level, which shows evidence of previous expeditions (largely in the form of a wall blown to pieces).
 Moving down to the second floor, we head off in a different direction to what has been previously explored, moving south from the ankle-deep water in the first room.
@@ -62,7 +62,7 @@ Michigan Jones is killed (again) and Le'Darovich also kills the final skeleton.
 Deciding that first aid is for losers, not sucker, Le'Darovich turns Sir Ron into a vampire.
 They loot some magical spears off the skeletons, take the head (and gag it) and flee back out of the dungeon with no further incident.
 
-== Comments
+## Comments
 
 Very fun session.
 Ending up with a near TPK because of a knight being an idiot was great.
