@@ -3,12 +3,13 @@ title: 'Bookpost 2026 - Non-Fiction'
 slug: 'bookpost_2026_nf'
 date: 2026-12-17T16:53:00
 categories: ['thoughts']
-tags: ['misc', 'books']
+tags: ['misc', 'books', 'non-fiction', 'review']
 ---
 
 Inspired by [idraluna](https://idraluna-archives.bearblog.dev/2026-bookpost/), a list of books that I read this year with super-short reviews of them.
-My storygraph has 100 recorded reads as I write this, so I am splitting them up.
-This first post (which may be the only one, depending on my mood) is the non-fiction I read this year (25 books), and one or two I have on the go might still make it on in an update.
+My Storygraph has 100 recorded reads as I write this, so I am splitting them up.
+This first post is the non-fiction I read this year (25 books), and one or two I have on the go might still make it on in an update.
+For fiction, see [this post](../bookpost_2026_f).
 Seems like I read a lot of history, for whatever reason.
 The list is in reverse order, with the most recent books first.
 Titles is bold are ones that I particularly liked, for whatever reason.
