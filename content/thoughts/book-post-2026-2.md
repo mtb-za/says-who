@@ -85,6 +85,11 @@ Books in series read this year:
 - 6: Mirror Dance
 
 ### Amelia Peabody - Elizabeth Peters
+Written by an Egyptologist, the series starts in the 1880s with an Independent Woman of Means travelling to Egypt in search of excitement and adventure.
+The first one is very fun, and they get moderately sillier over time, according to my wife who quite likes them.
+The mysteries have a touch of the supernatural, but it seems to be mundane, at least so far.
+Again, these would likely make excellent TV movies.
+Special shout out to one of the later books being "The Last Camel Died at Noon", which is hilarious to me.
 
 Books in series read this year:
 1. The Curse of the Pharaohs
